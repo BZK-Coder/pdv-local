@@ -28,7 +28,7 @@ Sistema de Ponto de Venda (PDV) **100% local**, clone visual e funcional do Nex/
 
 ```bash
 # 1. Entrar na pasta do projeto
-cd "D:\PROJETOS CLAUDE\pdv-local"
+cd "D:\PROJETOS CLAUDE\01_PROJETOS\pdv-local"
 
 # 2. Instalar dependências
 npm install

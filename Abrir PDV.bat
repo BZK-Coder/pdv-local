@@ -1,4 +1,4 @@
 @echo off
-cd /d "D:\PROJETOS CLAUDE\pdv-local"
+cd /d "%~dp0"
 call npx electron .
 pause
